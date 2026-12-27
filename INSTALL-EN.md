@@ -1,4 +1,4 @@
-# AINOTE 2 Monitor 0.4.0
+# AINOTE 2 Monitor 0.4.1
 
 **Installation and user guide**
 
@@ -10,7 +10,7 @@ Windows x64 · Android 14 and up
 - **AINOTE 2** — Just the one file, `AINOTE2-Monitor-0.3.4.apk`. Copy it over, install and open it. “Waiting for USB frame” is fine. The app’s waiting for a connection.
 - **Cable** — USB-C, with data. A charge-only lead won’t do.
 
-> Coming from 0.3.4 or 0.3.5? Just swap out `AINOTE2-Monitor.exe`. Same tablet app, same driver. If you’re moving folders, copy `platform-tools` over too.
+> Coming from 0.3.4, 0.3.5 or 0.4.0? Just swap out `AINOTE2-Monitor.exe`. Same tablet app, same driver. If you’re moving folders, copy `platform-tools` over too.
 
 ## First run on the PC
 
