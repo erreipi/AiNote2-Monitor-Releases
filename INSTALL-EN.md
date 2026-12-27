@@ -10,8 +10,6 @@ Windows x64 · Android 14 and up
 - **AINOTE 2** — Just the one file, `AINOTE2-Monitor-0.3.4.apk`. Copy it over, install and open it. “Waiting for USB frame” is fine. The app’s waiting for a connection.
 - **Cable** — USB-C, with data. A charge-only lead won’t do.
 
-> Coming from 0.3.4, 0.3.5 or 0.4.0? Just swap out `AINOTE2-Monitor.exe`. Same tablet app, same driver. If you’re moving folders, copy `platform-tools` over too.
-
 ## First run on the PC
 
 Open `AINOTE2-Monitor.exe`. If ADB is missing, go through these in order.
@@ -94,19 +92,7 @@ No retries till you click Start streaming or reopen the PC app. To forget the ta
 
 Still an extra desktop after stopping? Disconnect it in Windows Display settings or remove the driver in Virtual Driver Control.
 
-## Trying another PC
-
-- [ ] Unzip into a fresh folder.
-- [ ] Check USB detection.
-- [ ] Check desktop extension.
-- [ ] Other monitors still OK?
-- [ ] Move a window onto the AINOTE 2.
-- [ ] Check for a full picture in all four orientations.
-- [ ] Unplug and reconnect the USB cable.
-- [ ] Quit and reopen the PC app.
-- [ ] Try Stop streaming.
-
-Check the picture on the tablet itself as the counter only counts frames sent by the PC.
+## Reporting a problem
 
 For a problem report please include the Windows version, Check setup results and where you got stuck. No device serial numbers please.
 
